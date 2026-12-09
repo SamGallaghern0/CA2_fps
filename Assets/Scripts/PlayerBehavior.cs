@@ -50,6 +50,17 @@ public class PlayerBehavior : MonoBehaviour
         if (collision.gameObject.name == "Enemy")
         {
             _gameManager.HP -= 1;
+            Debug.Log("owie");
+        }
+        if (collision.gameObject.name == "Enemy with gun")
+        {
+            _gameManager.HP -= 1;
+            Debug.Log("owie");
+        }
+        if (collision.gameObject.name == "Bullet2(Clone)")
+        {
+            _gameManager.HP -= 1;
+            Debug.Log("ouch");
         }
     }
 
