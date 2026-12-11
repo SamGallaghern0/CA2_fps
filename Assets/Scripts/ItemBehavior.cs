@@ -2,6 +2,9 @@ using UnityEngine;
 
 public class ItemBehavior : MonoBehaviour
 {
+    [SerializeField] AudioClip collectSound;
+    [SerializeField] float volume = 1f;
+
     public GameBehavior GameManager;
 
     private void Start()
@@ -12,6 +15,7 @@ public class ItemBehavior : MonoBehaviour
     {
         if (collision.gameObject.name == "Player")
         {
+            AudioSource.PlayClipAtPoint(collectSound, transform.position, volume);
             Destroy(this.transform.gameObject);
             Debug.Log("Item collected!");
         }

@@ -17,6 +17,8 @@ public class GameBehavior : MonoBehaviour
     public Button WinButton;
     public Button LoseButton;
 
+    public string gameSceneName = "TitleScreen";
+
     public void Start()
     {
         _ItemBaseText = ItemText.text;
@@ -72,5 +74,10 @@ public class GameBehavior : MonoBehaviour
     {
         SceneManager.LoadScene(0);
         Time.timeScale = 1f;
+    }
+
+    public void WinGame()
+    {
+        SceneManager.LoadScene(gameSceneName);
     }
 }

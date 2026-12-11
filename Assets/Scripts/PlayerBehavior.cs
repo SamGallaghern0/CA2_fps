@@ -62,6 +62,11 @@ public class PlayerBehavior : MonoBehaviour
             _gameManager.HP -= 1;
             Debug.Log("ouch");
         }
+        if (collision.gameObject.name == "Enemy chaser")
+        {
+            _gameManager.HP -= 2;
+            Debug.Log("ouch");
+        }
     }
 
     void FixedUpdate()
