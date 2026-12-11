@@ -8,11 +8,11 @@ public class GameBehavior : MonoBehaviour
     public TextMeshProUGUI HealthText, ItemText, ProgressText;
 
     private int _itemsCollected = 0;
-    private int _playerHP = 10;
+    private int _playerHP = 5;
 
     private string _ItemBaseText;
     private string _HealthBaseText;
-    public int MaxItems = 1;
+    public int MaxItems = 2;
 
     public Button WinButton;
     public Button LoseButton;
